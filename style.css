@@ -1,0 +1,77 @@
+<style>
+/*body section*/
+    .body{ margin: 10%;
+    font-family: Arial, Helvetica, sans-serif; }
+    /*header*/
+    header{
+        background-color: #4d3232;
+        border-radius: 10px;
+        color: rgb(250, 249, 249);
+        padding: 30px;
+        text-align: center;
+    
+    }
+
+   nav a{
+    margin:60px;
+    color: rgb(252, 250, 251);
+    text-decoration: none;
+    font-size: 16x;
+    font-weight: bold;
+   }
+   nav a:hover{
+    color: rgb(221, 217, 3);
+   }
+   /*evu*/
+   .evu{
+    color: white;
+    background-color: rgb(70, 48, 48);
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+   }
+   .evu button{
+    color: rgb(224, 217, 217);
+    background: red;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+
+   }
+   /*menu*/
+   .menu{
+    background-color: rgb(48, 37, 37);
+    text-align: center;
+    padding: 20px;
+   }
+   .card{
+    display: inline-block;
+    padding: 20px;
+    margin: 10px;
+    background: #e0acc2;
+    border-radius: 10px;
+    width: 300px;}
+    .card img {
+    width: 100%;
+    border-radius: 10px;
+}
+.card img:hover {
+    transform: scale(1.05);
+    transition: 0.4s;
+}
+    /*about*/
+    .about{
+        text-align: center;
+        padding: 20px;
+        background: #cfb1b1;
+    }
+    /*footer*/
+    footer{
+        background: black;
+        text-align: center;
+        color: white;
+        padding: 15px;
+    }
+
+</style>
